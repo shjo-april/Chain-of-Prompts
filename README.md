@@ -334,7 +334,7 @@ Our first-party code is released under [**CC BY-NC 4.0**](https://creativecommon
 research and education** with attribution. Any commercial use requires prior written
 permission. For commercial licensing, please contact **both**:
 
-- Sanghyun Jo: shjo.april@gmail.com
+- Sanghyun Jo: sanghyun.jo@snu.ac.kr
 - Kyungsu Kim: kyskim@snu.ac.kr
 
 The vendored Segment Anything model code under `core/sam` and the SAM 3 weights are
